@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Claude local settings (keep out of repo)
+.claude/settings.local.json
+
+# Backup files
+*.bak
+*.backup
+
+# Node modules (if any)
+node_modules/
