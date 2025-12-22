@@ -4,10 +4,5 @@
   "description": "Trading indicator development for TradingView, NinjaTrader, and Tradovate",
   "author": {
     "name": "Luther Barnum"
-  },
-  "license": "MIT",
-  "keywords": ["trading", "indicators", "pine-script", "ninjatrader", "tradovate", "futures"],
-  "commands": "./commands/",
-  "agents": "./agents/",
-  "skills": "./skills/"
+  }
 }
